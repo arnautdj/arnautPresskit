@@ -504,21 +504,14 @@ footer {
 }
 
 .xdjxz-card-img {
-    max-width: 100%;
-    max-height: 220px;
-    object-fit: contain;
-    filter: brightness(0.95);
-    transition: filter 0.3s ease;
-}
-
-.dj-anchor-card:hover .xdjxz-card-img {
-    filter: brightness(1.05);
+    width: 100%;
+    max-width: 220px;
+    height: auto;
 }
 
 @media (max-width: 767.98px) {
     .xdjxz-card-img {
-        max-height: 160px;
-        margin-top: 0.5rem;
+        max-width: 240px;
     }
 }
 
