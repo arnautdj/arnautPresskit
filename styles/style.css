@@ -869,6 +869,33 @@ footer {
     margin-bottom: 0.75rem;
 }
 
+/* Bloque "Incluye" bajo el precio. La línea de arriba es el borde inferior
+   de .dj-price-card-top; este bloque pone la de abajo con el mismo trazo. */
+.pkg-incluye {
+    font-size: 0.875rem;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.55);
+    padding-bottom: 1rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    /* Reparte el texto en líneas de largo parecido en vez de dejar una palabra suelta */
+    text-wrap: balance;
+}
+
+.pkg-incluye-label {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 600;
+}
+
+.pkg-equipo-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0.75rem;
+}
+
 /* ===== VERSIÓN SOLO FIESTA (banner .upgrade-banner) ===== */
 #solo-fiesta {
     background-color: rgb(var(--clr-bg-2));

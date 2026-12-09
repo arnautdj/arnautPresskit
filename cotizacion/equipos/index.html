@@ -68,8 +68,10 @@
                     <!-- Los dos inline-block van en una sola línea si caben; si no, se parten tras "servicio:" -->
                     <p style="color:rgba(255,255,255,0.5); max-width:680px;" class="mx-auto mb-2">
                         <span class="d-inline-block">Cada paquete incluye 6 horas de servicio:</span>
-                        <span class="d-inline-block">3 de ambientación + 3 de DJ Show.</span>
-                        <span class="d-block">Solo elige tu sonido ideal por aforo.</span>
+                        <span class="d-inline-block">3 de Ambientación + 3 de DJ Show.</span>
+                        <!-- Si no cabe, se parte tras "Ambientación:" y no en medio de la lista -->
+                        <span class="d-block">(Ambientación: <span class="text-nowrap">recepción, vals y programa)</span></span>
+                        <span class="d-block mt-2">Solo elige tu sonido ideal por aforo.</span>
                     </p>
                     <p style="color:rgba(255,255,255,0.5); max-width:520px;" class="mx-auto mb-0">
                         ¿Tu evento es solo fiesta?
@@ -97,11 +99,15 @@
                                 <p class="dj-price-value mb-0" data-precio="paquetes.estandar">$550</p>
                             </div>
 
+                            <!-- Mismo texto en las tres tarjetas; los &nbsp; y text-nowrap evitan cortes raros -->
+                            <p class="pkg-incluye text-center">
+                                <span class="pkg-incluye-label">Incluye</span> <span class="text-nowrap">6h de Servicio</span>&nbsp;·
+                                <span class="text-nowrap">Micrófono inalámbrico</span>&nbsp;· <span class="text-nowrap">Iluminador en vivo</span>&nbsp;·
+                                <span class="text-nowrap">Equipo de DJ</span>
+                            </p>
+
+                            <p class="pkg-equipo-label">Equipo</p>
                             <ul class="list-unstyled dj-feature-list flex-grow-1">
-                                <li><i class="bi bi-check-circle-fill"></i> 6 horas de servicio: 3 de ambientación (recepción, vals y programa) + 3 de DJ Show</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Micrófono inalámbrico para el programa</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Show de luces en vivo con iluminador</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Consola Pioneer XDJ-AZ</li>
                                 <li><i class="bi bi-check-circle-fill"></i> 2 Cajas Activas Beta 3</li>
                                 <li><i class="bi bi-check-circle-fill"></i> 1 Sub Bajo Activo Beta 3</li>
                                 <li><i class="bi bi-check-circle-fill"></i> 4 Luces de Tacho LED</li>
@@ -134,15 +140,17 @@
                                 <p class="dj-price-value mb-0" data-precio="paquetes.avanzado">$620</p>
                             </div>
 
+                            <p class="pkg-incluye text-center">
+                                <span class="pkg-incluye-label">Incluye</span> <span class="text-nowrap">6h de Servicio</span>&nbsp;·
+                                <span class="text-nowrap">Micrófono inalámbrico</span>&nbsp;· <span class="text-nowrap">Iluminador en vivo</span>&nbsp;·
+                                <span class="text-nowrap">Equipo de DJ</span>
+                            </p>
+
+                            <p class="pkg-equipo-label">Equipo</p>
                             <ul class="list-unstyled dj-feature-list flex-grow-1">
-                                <li><i class="bi bi-check-circle-fill"></i> 6 horas de servicio: 3 de ambientación (recepción, vals y programa) + 3 de DJ Show</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Micrófono inalámbrico para el programa</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Show de luces en vivo con iluminador</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Consola Pioneer XDJ-AZ</li>
                                 <li><i class="bi bi-check-circle-fill"></i> 2 Cajas Activas Beta 3</li>
                                 <li><i class="bi bi-check-circle-fill"></i> 2 Sub Bajos Activos Beta 3</li>
                                 <li><i class="bi bi-check-circle-fill"></i> 4 Luces de Tacho LED</li>
-
                                 <li><i class="bi bi-check-circle-fill"></i> 1 Máquina de Humo</li>
                             </ul>
 
@@ -173,18 +181,21 @@
                                 <p class="dj-price-value mb-0" data-precio="paquetes.premium">$650</p>
                             </div>
 
+                            <p class="pkg-incluye text-center">
+                                <span class="pkg-incluye-label">Incluye</span> <span class="text-nowrap">6h de Servicio</span>&nbsp;·
+                                <span class="text-nowrap">Micrófono inalámbrico</span>&nbsp;· <span class="text-nowrap">Iluminador en vivo</span>&nbsp;·
+                                <span class="text-nowrap">Equipo de DJ</span>
+                            </p>
+
+                            <p class="pkg-equipo-label">Equipo</p>
                             <ul class="list-unstyled dj-feature-list flex-grow-1">
-                                <li><i class="bi bi-check-circle-fill"></i> 6 horas de servicio: 3 de ambientación (recepción, vals y programa) + 3 de DJ Show</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Micrófono inalámbrico para el programa</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Show de luces en vivo con iluminador</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Consola Pioneer XDJ-AZ</li>
                                 <li><i class="bi bi-check-circle-fill"></i> 2 Cajas Activas Beta 3</li>
                                 <li><i class="bi bi-check-circle-fill"></i> 2 Torres RCF Evox J8</li>
                                 <li><i class="bi bi-check-circle-fill"></i> 1 Sub Bajo Activo Beta 3</li>
                                 <li><i class="bi bi-check-circle-fill"></i> 4 Luces de Tacho LED</li>
                                 <li><i class="bi bi-check-circle-fill"></i> 2 Luces Robóticas</li>
                                 <li><i class="bi bi-check-circle-fill"></i> 1 Máquina de Humo</li>
-                                <li><i class="bi bi-check-circle-fill"></i> 1 Luz Laser con Bola Disco</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 1 Luz Láser con Bola Disco</li>
                             </ul>
 
                             <a href="https://wa.me/593987093563?text=Hola%20Arnaut%2C%20me%20interesa%20el%20Paquete%20Premium%20(%24650)%20para%20mi%20evento."
