@@ -905,6 +905,38 @@ footer {
     align-items: start;
 }
 
+/* Ítem que NO incluye la opción: ícono gris en lugar del check verde */
+.dj-feature-list i.feature-excluded {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+/* Precios resultantes: una fila por paquete, nombre a la izquierda y precio a la derecha */
+/* Tabla de precios + botón: mismo ancho, con el botón centrado bajo la tabla */
+.solo-fiesta-cotizar {
+    max-width: 300px;
+    text-align: center;
+}
+
+.solo-fiesta-precios li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.85);
+    white-space: nowrap;
+}
+
+.solo-fiesta-precios li:last-child {
+    border-bottom: 0;
+}
+
+.solo-fiesta-precios li > span:last-child {
+    color: #fff;
+    font-weight: 700;
+}
+
 /* ===== PRODUCCION MAYOR ===== */
 #produccion-mayor {
     position: relative;

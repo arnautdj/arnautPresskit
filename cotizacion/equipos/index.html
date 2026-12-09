@@ -65,9 +65,11 @@
                 <div class="text-center mb-5">
                     <span class="badge border border-light text-light px-3 py-2 text-uppercase mb-3">Paquetes</span>
                     <h2 class="text-uppercase fw-bold text-white mb-2">Elige tu paquete</h2>
-                    <p style="color:rgba(255,255,255,0.5); max-width:520px;" class="mx-auto mb-2">
-                        Cada paquete incluye 6 horas de servicio: 3 de ambientación y protocolo + 3 de DJ Show.
-                        Solo elige tu sonido ideal por aforo.
+                    <!-- Los dos inline-block van en una sola línea si caben; si no, se parten tras "servicio:" -->
+                    <p style="color:rgba(255,255,255,0.5); max-width:680px;" class="mx-auto mb-2">
+                        <span class="d-inline-block">Cada paquete incluye 6 horas de servicio:</span>
+                        <span class="d-inline-block">3 de ambientación + 3 de DJ Show.</span>
+                        <span class="d-block">Solo elige tu sonido ideal por aforo.</span>
                     </p>
                     <p style="color:rgba(255,255,255,0.5); max-width:520px;" class="mx-auto mb-0">
                         ¿Tu evento es solo fiesta?
@@ -96,7 +98,7 @@
                             </div>
 
                             <ul class="list-unstyled dj-feature-list flex-grow-1">
-                                <li><i class="bi bi-check-circle-fill"></i> 6 horas de servicio: 3 de ambientación + 3 de DJ Show</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 6 horas de servicio: 3 de ambientación (recepción, vals y programa) + 3 de DJ Show</li>
                                 <li><i class="bi bi-check-circle-fill"></i> Micrófono inalámbrico para el programa</li>
                                 <li><i class="bi bi-check-circle-fill"></i> Show de luces en vivo con iluminador</li>
                                 <li><i class="bi bi-check-circle-fill"></i> Consola Pioneer XDJ-AZ</li>
@@ -133,7 +135,7 @@
                             </div>
 
                             <ul class="list-unstyled dj-feature-list flex-grow-1">
-                                <li><i class="bi bi-check-circle-fill"></i> 6 horas de servicio: 3 de ambientación + 3 de DJ Show</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 6 horas de servicio: 3 de ambientación (recepción, vals y programa) + 3 de DJ Show</li>
                                 <li><i class="bi bi-check-circle-fill"></i> Micrófono inalámbrico para el programa</li>
                                 <li><i class="bi bi-check-circle-fill"></i> Show de luces en vivo con iluminador</li>
                                 <li><i class="bi bi-check-circle-fill"></i> Consola Pioneer XDJ-AZ</li>
@@ -172,7 +174,7 @@
                             </div>
 
                             <ul class="list-unstyled dj-feature-list flex-grow-1">
-                                <li><i class="bi bi-check-circle-fill"></i> 6 horas de servicio: 3 de ambientación + 3 de DJ Show</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 6 horas de servicio: 3 de ambientación (recepción, vals y programa) + 3 de DJ Show</li>
                                 <li><i class="bi bi-check-circle-fill"></i> Micrófono inalámbrico para el programa</li>
                                 <li><i class="bi bi-check-circle-fill"></i> Show de luces en vivo con iluminador</li>
                                 <li><i class="bi bi-check-circle-fill"></i> Consola Pioneer XDJ-AZ</li>
@@ -196,12 +198,6 @@
                     </div>
 
                 </div>
-
-                <p style="color:rgba(255,255,255,0.5); max-width:640px;" class="small text-center mx-auto mt-4 mb-0">
-                    La ambientación es el periodo previo a la fiesta: música de fondo durante la llegada de los
-                    invitados y el programa formal, audio para el maestro de ceremonias, musicalización del vals y
-                    acompañamiento del protocolo.
-                </p>
             </div>
         </section>
 
@@ -225,29 +221,31 @@
                                 ¿Tu evento es solo fiesta, sin recepción, vals ni programa formal? Elige cualquier
                                 paquete en su versión solo fiesta.
                             </p>
-                            <span class="upgrade-price-tag">−<span data-precio="soloFiesta">$100</span> en cualquier paquete</span>
+                            <span class="upgrade-price-tag">−<span data-precio="soloFiesta">$100</span> En cualquier paquete</span>
                         </div>
 
                         <div class="col-lg-7">
                             <ul class="list-unstyled dj-feature-list mb-3">
-                                <li><i class="bi bi-check-circle-fill"></i> Mantienes las 3 horas de DJ Show y todo el
-                                    equipo de sonido e iluminación de tu paquete.</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Sin las 3 horas de ambientación, el
-                                    micrófono ni el iluminador en vivo.</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Mantienes las 3 horas de DJ Show, el
+                                    iluminador en vivo y todo el equipo de sonido e iluminación de tu paquete.</li>
+                                <li><i class="bi bi-dash-circle feature-excluded"></i> Sin las 3 horas de ambientación ni
+                                    el micrófono para el programa.</li>
                             </ul>
-                            <p class="text-white fw-semibold mb-3">
-                                <span class="text-nowrap">Estándar <span data-precio="paquetes.estandar"
-                                        data-restar="soloFiesta">$450</span></span> ·
-                                <span class="text-nowrap">Avanzado <span data-precio="paquetes.avanzado"
-                                        data-restar="soloFiesta">$520</span></span> ·
-                                <span class="text-nowrap">Premium <span data-precio="paquetes.premium"
-                                        data-restar="soloFiesta">$550</span></span>
-                            </p>
-                            <a href="https://wa.me/593987093563?text=Hola%20Arnaut%2C%20me%20interesa%20la%20versi%C3%B3n%20solo%20fiesta%20de%20un%20paquete."
-                                target="_blank" rel="noopener noreferrer"
-                                class="btn btn-outline-light rounded-pill px-4 fw-semibold">
-                                <i class="bi bi-whatsapp me-2"></i>Cotizar versión solo fiesta
-                            </a>
+                            <div class="solo-fiesta-cotizar">
+                                <ul class="list-unstyled solo-fiesta-precios mb-3">
+                                    <li><span>Estándar</span> <span data-precio="paquetes.estandar"
+                                            data-restar="soloFiesta">$450</span></li>
+                                    <li><span>Avanzado</span> <span data-precio="paquetes.avanzado"
+                                            data-restar="soloFiesta">$520</span></li>
+                                    <li><span>Premium</span> <span data-precio="paquetes.premium"
+                                            data-restar="soloFiesta">$550</span></li>
+                                </ul>
+                                <a href="https://wa.me/593987093563?text=Hola%20Arnaut%2C%20me%20interesa%20la%20versi%C3%B3n%20solo%20fiesta%20de%20un%20paquete."
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-outline-light rounded-pill px-4 fw-semibold">
+                                    <i class="bi bi-whatsapp me-2"></i>Cotizar versión solo fiesta
+                                </a>
+                            </div>
                         </div>
 
                     </div>
