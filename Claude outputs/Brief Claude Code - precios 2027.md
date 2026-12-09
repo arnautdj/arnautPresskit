@@ -79,7 +79,7 @@ La sección `#formatos-show` pasa de **3 tarjetas** (base $250, "Equipo Provisto
 - Reutiliza los estilos de `.dj-logistics-card` y `.dj-logistics-price-badge`. Agrega CSS mínimo solo si es imprescindible.
 - Título: `Set de line-up`. Subtítulo: `Para eventos con varios DJs · hasta 2 horas`.
 - **Opción A — Con el equipo del evento: `$200`** (`data-precio="lineup.equipoEvento"`)
-  - Nota: `El equipo debe cumplir con mi rider técnico.` y el enlace actual al PDF `../../docs/ARNAUT_Tech_Rider_2026.pdf` (lo trasladas desde la tarjeta "Equipo Provisto").
+  - Nota: `El equipo debe cumplir con mi rider técnico.` y el enlace actual al PDF `../../docs/ARNAUT_Tech_Rider_2027.pdf` (lo trasladas desde la tarjeta "Equipo Provisto").
   - Botón WhatsApp: `Hola Arnaut, quiero cotizar un Set de line-up con el equipo del evento ({precio}).`
 - **Opción B — Con mi XDJ-AZ: `$300`** (`data-precio="lineup.conAZ"`)
   - Nota: `Mi XDJ-AZ queda disponible para todos los DJs del line-up, sin costo adicional.`
