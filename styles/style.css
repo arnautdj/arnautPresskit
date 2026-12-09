@@ -911,6 +911,55 @@ footer {
     border-left: 3px solid rgba(255, 255, 255, 0.35);
     border-radius: var(--radius-card);
     padding: 2rem 2.25rem;
+    /* Apilado: ancho limitado y centrado para que no se estire en iPad vertical */
+    max-width: 560px;
+    margin-inline: auto;
+}
+
+/* Apilado: misma separación viñetas → tabla que cuando compartían columna
+   (1rem, el margen del último ítem colapsaba con el de la lista), en lugar del gutter de 1.5rem */
+.upgrade-banner .dj-feature-list li:last-child {
+    margin-bottom: 0;
+}
+
+.upgrade-col-precios {
+    margin-top: 1rem;
+}
+
+/* Tres columnas desde xl (a 992px el botón se partía en tres líneas):
+   col-xl-5 / col-xl / col-xl-auto ≈ 5 / 4 / 3. La tercera toma el ancho del
+   botón en una línea y la segunda se queda con el resto.
+   Líneas verticales entre columnas y contenido centrado en vertical. */
+@media (min-width: 1200px) {
+    .upgrade-banner {
+        max-width: none;
+    }
+
+    .upgrade-banner > .row {
+        /* Mismo espacio a cada lado de la línea vertical */
+        --bs-gutter-x: 3rem;
+    }
+
+    .upgrade-col {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .upgrade-col-precios {
+        margin-top: var(--bs-gutter-y);
+    }
+
+    /* Tres columnas: ocupa toda la columna (sin márgenes automáticos que la encojan) */
+    .upgrade-col-precios .solo-fiesta-cotizar {
+        margin-inline: 0;
+    }
+
+    .solo-fiesta-cotizar .btn {
+        width: 100%;
+    }
 }
 
 .upgrade-price-tag {
@@ -942,6 +991,8 @@ footer {
 .solo-fiesta-cotizar {
     max-width: 300px;
     text-align: center;
+    /* Apilado: centrada en la tarjeta (en iPad vertical la tarjeta es más ancha que 300px) */
+    margin-inline: auto;
 }
 
 .solo-fiesta-precios li {
